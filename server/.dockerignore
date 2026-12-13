@@ -1,0 +1,6 @@
+node_modules
+coverage
+tests
+npm-debug.log
+.env
+audit-report.json
